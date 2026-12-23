@@ -66,4 +66,9 @@ d=105
 print(math.isclose(c,d,rel_tol=0.1))
 
 
+#prod(Multiplication of list or tuple)
+a=(2,20,2)
+print(math.prod(a))
 
+#Remainder(O/P:Floating Type)
+print(math.remainder(10,9))
